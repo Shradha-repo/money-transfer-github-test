@@ -15,7 +15,7 @@ logger = logging.getLogger("transfer_service")
 BANK_TIMEZONE = timezone(timedelta(hours=5, minutes=30))  # India Standard Time
 MIN_AMOUNT = Decimal("1.00")
 MAX_AMOUNT = Decimal("50000.00")
-DAILY_LIMIT = Decimal("50000.00")
+DAILY_LIMIT = Decimal("50000.00"
 FEE_FREE_LIMIT = Decimal("10000.00")
 FEE_RATE = Decimal("0.005")
 CENT = Decimal("0.01")
