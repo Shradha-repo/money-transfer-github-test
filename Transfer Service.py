@@ -172,6 +172,6 @@ class TransferService:
                    Decimal("0.00"))
 
     def _calculate_fee(self, amount: Decimal) -> Decimal:
-        if amount <= FEE_FREE_LIMIT:
+        if amount < FEE_FREE_LIMIT:
             return Decimal("0.00")
         return (amount * FEE_RATE).quantize(CENT, rounding=ROUND_HALF_UP)
